@@ -1,7 +1,10 @@
+cat > version.json <<'EOF'
 {
-  "versionCode": 11,
-  "versionName": "11",
-  "apkUrl": "https://github.com/maktoob2008-ux/mawaqet-app/releases/download/V10/mawaqet.apk",
+  "versionCode": 10,
+  "versionName": "10",
+  "apkUrl": "https://github.com/maktoob2008-ux/mawaqet-app/releases/download/v10/mawaqet.apk",
   "force": false,
   "notes": "• تحسين الأداء\n• إصلاح أخطاء"
 }
+EOF
+cat version.json
